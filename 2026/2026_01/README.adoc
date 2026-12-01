@@ -1,0 +1,14 @@
+= AoC 2026 - Jour 01 : <Titre>
+:autor: Harduin_Hero
+:toc: left
+:toc-title: Sommaire
+:stem: latexmath
+:source-highlighter: pygments
+:imagesdir: img
+
+link:../../README.adoc[HOME]
+
+Ceci est un rapport sur ma solution au puzzle **01** de l'https://adventofcode.com[Advent Of Code 2026].
+
+== Partie 1
+== Partie 2

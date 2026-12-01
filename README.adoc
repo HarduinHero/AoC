@@ -10,6 +10,8 @@
 [cols="1,~,1,1"]
 |===
 |Jour |Titre |Stars |Lien
+4.+^|**2026**
+|01 |Dusty Shed |``_ _`` |link:2026/2026_01/README.adoc[Voir]
 4.+^|**2025**
 |01 |Secret Entrance |``* *`` |link:2025/2025_01/README.adoc[Voir]
 |02 |Gift Shop |``* *`` |link:2025/2025_02/README.adoc[Voir]

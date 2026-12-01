@@ -16,6 +16,9 @@ def get_filecontent(filename:str) -> list[str] :
 
 def main_p1(target:str) -> int :
     input_data = get_filecontent(target)
+
+    // TODO
+
     return 0
     
 if __name__ == "__main__" :
@@ -34,6 +37,9 @@ from main_part1 import get_filecontent
 
 def main_p2(target:str) -> int:
     input_data = get_filecontent(target)
+
+    // TODO
+
     return 0
 
 if __name__ == "__main__" :
