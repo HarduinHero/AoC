@@ -11,13 +11,13 @@ MAIN_PART1_CONTENT = """# Autor Harduin_Hero
 
 def get_filecontent(filename:str) -> list[str] :
     with open(filename, "r") as file :
-        output = file.readlines()
+        output = [l.strip() for l in file.readlines()]
     return output
 
 def main_p1(target:str) -> int :
     input_data = get_filecontent(target)
 
-    // TODO
+    # TODO
 
     return 0
     
@@ -38,7 +38,7 @@ from main_part1 import get_filecontent
 def main_p2(target:str) -> int:
     input_data = get_filecontent(target)
 
-    // TODO
+    # TODO
 
     return 0
 
