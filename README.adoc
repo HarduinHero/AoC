@@ -12,13 +12,16 @@
 |Jour |Titre |Stars |Lien
 4.+^|**2026**
 |01 |Dusty Shed |``* *`` |link:2026/2026_01/README.adoc[Voir]
+|02 |Fulminating Farmland |``* *`` |link:2026/2026_02/README.adoc[Voir]
+|03 |Foggy Forest |``_ _`` |link:2026/2026_03/README.adoc[Voir]
 4.+^|**2025**
 |01 |Secret Entrance |``* *`` |link:2025/2025_01/README.adoc[Voir]
 |02 |Gift Shop |``* *`` |link:2025/2025_02/README.adoc[Voir]
 |03 |Lobby |``* *`` |link:2025/2025_03/README.adoc[Voir]
 |05 |Printing Department |``* *`` |link:2025/2025_05/README.adoc[Voir]
 |05 |Cafeteria |``* *`` |link:2025/2025_05/README.adoc[Voir]
-|06 |Trash Compactor |``_ _`` |link:2025/2025_06/README.adoc[Voir]
+|06 |Trash Compactor |``* *`` |link:2025/2025_06/README.adoc[Voir]
+|07 |Laboratories |``_ _`` |link:2025/2025_07/README.adoc[Voir]
 4.+^|**2023**
 |01 |Trebuchet?! |``* *`` |link:2023/2023_01/README.adoc[Voir]
 |02 |Cube Conundrum |``* *`` |link:2023/2023_02/README.adoc[Voir]
